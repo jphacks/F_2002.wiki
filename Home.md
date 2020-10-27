@@ -7,8 +7,8 @@
 - [その他]()
 
 ## 議事録
+- [Learning Splint：アイデア出し](https://github.com/jphacks/F_2002/wiki/Learning%E3%83%BBSplint%EF%BC%9A2%E6%97%A5%E7%9B%AE)
 - [アイデア]()
-
 ## デザイン
 - [環境構築]()
 - [仕様の共有]()
