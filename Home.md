@@ -24,7 +24,7 @@
 
 ## サーバーサイド
 - [環境構築]()
-- [データベース]()
+- [データベース](https://docs.google.com/document/d/1TSHCFADbkK_uNSHu1FwNCHmPvmPbjBtAv57iMt7EsKg/edit?usp=sharing)
 - [ガイドライン]()
 - [Commands]()
 - [テスト]()
