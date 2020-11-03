@@ -1,29 +1,30 @@
-## `テストの仕様について
-### GetAll
+#　基本的なテストの仕様について
+## GetAll
   - 200: Success
   - 500: Server Error
-### GetOne
+## GetOne
   - 200: Success
   - 403: (if Authorized) Prohibited
   - 404: Not Found
   - 500: Server Error
-### Post
+## Post
   - 201: Success Created
   - 400: Bad Request
   - 403: (Authority) Prohibited
   - 500: Server Error 
-### Put
+## Put
   - 200: Success Changed 
   - 400: Bad Request
   - 403: (if not Authorized) Prohibited
   - 404: Not Found 
   - 500: Server Error  
-### Delete 
+## Delete 
   - 200: Success Deleted
   - 403: (Authority) Prohibited
   - 404: Not Found 
   - 500: Server Error
 
+# 本番環境上での仕様
 ## Users
 ### GET /users
 - 200:  正常
