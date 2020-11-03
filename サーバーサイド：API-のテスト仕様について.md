@@ -4,13 +4,13 @@
   - 500: Server Error
 ## GetOne
   - 200: Success
-  - 403: (if Authorized) Prohibited
+  - 403: (if not Authorized) Prohibited
   - 404: Not Found
   - 500: Server Error
 ## Post
   - 201: Success Created
   - 400: Bad Request
-  - 403: (Authority) Prohibited
+  - 403: (if not Authorized) Prohibited
   - 500: Server Error 
 ## Put
   - 200: Success Changed 
@@ -20,7 +20,7 @@
   - 500: Server Error  
 ## Delete 
   - 200: Success Deleted
-  - 403: (Authority) Prohibited
+  - 403: (if not Authorized) Prohibited
   - 404: Not Found 
   - 500: Server Error
 
